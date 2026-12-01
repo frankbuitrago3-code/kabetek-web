@@ -1,7 +1,7 @@
 /* Kabetek · Kabi, la mascota animada, la tecla del logo y el formulario a WhatsApp. */
 {
   // Número de WhatsApp partido en trozos para que no aparezca entero en la web.
-  const PARTES_WA = ["34", "694", "236", "561"];
+  const PARTES_WA = ["34", "691", "236", "561"];
   const WHATSAPP = PARTES_WA.join("");
   const enlaceWA = (texto) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`;
   // Convierte los enlaces marcados con data-wa en enlaces reales a WhatsApp.
