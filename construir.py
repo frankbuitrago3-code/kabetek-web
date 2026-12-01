@@ -96,7 +96,7 @@ def pagina(nombre: str, titulo: str, descripcion: str, activo: str, contenido: s
     </div>
     <div><h3>Empresa</h3><ul><li><a href="servicios.html">Servicios</a></li><li><a href="sistemas.html">Sistemas</a></li><li><a href="sectores.html">Sectores</a></li><li><a href="nosotros.html">Nosotros</a></li></ul></div>
     <div><h3>Ayuda</h3><ul><li><a href="servicios.html#precios">Precios</a></li><li><a href="contacto.html#preguntas">Preguntas frecuentes</a></li><li><a href="contacto.html">Diagnóstico gratis</a></li></ul></div>
-    <div><h3>Síguenos</h3><ul><li><a href="{INSTAGRAM}" rel="noopener">Instagram</a></li><li><a href="{TIKTOK}" rel="noopener">TikTok</a></li><li><a href="{wa('Hola Kabetek, quiero información.')}" rel="noopener">WhatsApp</a></li></ul></div>
+    <div><h3>Síguenos</h3><ul><li><a href="{INSTAGRAM}" rel="noopener">Instagram</a></li><li><a href="{TIKTOK}" rel="noopener">TikTok</a></li><li><a href="{wa('Hola Kabetek, quiero información.')}" rel="noopener">WhatsApp</a></li><li><a href="mailto:hola@kabetek.com">hola@kabetek.com</a></li></ul></div>
     <p class="legal">© 2026 Kabetek. Precios orientativos en dólares; se pueden pagar en bolívares a la tasa oficial del BCV del día.</p>
   </div>
 </footer>
