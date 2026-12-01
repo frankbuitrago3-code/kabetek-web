@@ -381,3 +381,5 @@ a.chip:hover { background: var(--caribe); color: #fff; }
 .qr-caja p { font-size: 15px; color: var(--gris-1); }
 .qr-caja b { display: block; color: var(--marino); }
 .pie .legal { max-width: none; }
+.qr-doble { display: flex; flex-wrap: wrap; gap: 12px; }
+.qr-doble .qr-caja { margin-top: 0; max-width: 250px; }

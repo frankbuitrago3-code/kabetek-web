@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Carrito · Carta digital de ejemplo · Kabetek</title>
+<meta name="description" content="Carta digital de ejemplo para comida rápida venezolana: perros calientes, hamburguesas y cachapas, con fotos, precios en $ o Bs y pedido por WhatsApp.">
+<meta name="theme-color" content="#FF5B14">
+<link rel="icon" href="../../img/kabetek-icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="aviso-demo">Carta de ejemplo hecha por Kabetek · <a href="../../servicios.html#precios">¿Quieres una para tu negocio?</a></p>
+<header class="barra">
+  <div class="envoltura">
+    <button class="marca" type="button" aria-label="El Carrito, inicio"><span class="sello" aria-hidden="true">EC</span><span><b>El Carrito</b><small>Perros, burgers y cachapas</small></span></button>
+    <div class="acciones">
+      <div class="moneda" role="group" aria-label="Moneda de los precios"><button type="button" data-m="usd">$</button><button type="button" data-m="bs">Bs</button></div>
+      <button class="bolsa" type="button" aria-label="Ver mi pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="texto">Pedido</span><span class="num" hidden>0</span></button>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<p class="tasa">Precios de ejemplo. Tasa de ejemplo: Bs 100,00 por $1; en la carta real el negocio la actualiza cada día.<br>Carta digital hecha por <a href="../../index.html">Kabetek</a>.</p>
+<button class="barra-pedido" id="barra-pedido" type="button" hidden><span class="resumen"></span><span class="ir">Ver pedido</span></button>
+<div class="velo" id="velo" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
