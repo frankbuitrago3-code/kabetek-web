@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sabor Venezolano · Carta digital de ejemplo · Kabetek</title>
+<meta name="description" content="Carta digital de ejemplo para restaurante de comida criolla venezolana: pabellón, arepas, cachapas, hervido, tequeños y más, con pedido por WhatsApp y precios en $ o Bs.">
+<meta name="theme-color" content="#12100E">
+<link rel="icon" href="../../img/kabetek-icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="aviso-demo">Carta de ejemplo hecha por Kabetek · <a href="../../servicios.html#precios">¿Quieres una para tu restaurante?</a></p>
+<div class="hoja">
+  <header class="barra" id="barra">
+    <span class="mini">Sabor Venezolano</span>
+    <div class="moneda" role="group" aria-label="Moneda de los precios"><button type="button" data-m="usd">$</button><button type="button" data-m="bs">Bs</button></div>
+  </header>
+
+  <section class="portada" id="portada">
+    <!-- Hojas de plátano dibujadas a línea -->
+    <svg class="hojas" viewBox="0 0 200 400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <path d="M100 390C60 300 28 200 58 100 78 40 120 10 152 5c10 80 0 200-52 385Z"/>
+      <path d="M100 390c10-140 30-270 52-385"/>
+      <path d="M106 340l-40-26M111 300l-50-34M116 262l-58-44M121 222l-60-52M127 182l-60-58M133 142l-50-62M139 100l-34-56M108 340l30-30M113 300l34-40M118 262l36-46M124 222l30-50M130 182l24-52M136 142l18-50"/>
+    </svg>
+    <svg class="hojas izq" viewBox="0 0 200 400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <path d="M100 390C60 300 28 200 58 100 78 40 120 10 152 5c10 80 0 200-52 385Z"/>
+      <path d="M100 390c10-140 30-270 52-385"/>
+      <path d="M111 300l-50-34M121 222l-60-52M133 142l-50-62M113 300l34-40M124 222l30-50M136 142l18-50"/>
+    </svg>
+    <svg class="campana-logo" viewBox="0 0 64 44" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="7" rx="6" ry="4"/><path d="M4 36a28 26 0 0 1 56 0Z"/><rect x="0" y="37" width="64" height="5" rx="2.5"/></svg>
+    <h1 class="nombre guion">Sabor Venezolano</h1>
+    <div class="escenario">
+      <div class="anillo" aria-hidden="true"></div>
+      <div class="plato"><img src="fotos/pabellon.webp" alt="Pabellón criollo" width="672" height="564"></div>
+      <div class="base" aria-hidden="true"></div>
+      <svg class="vapor" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M30 85c-12-14 12-22 0-38s10-24 0-40"/><path d="M60 85c-12-14 12-22 0-38s10-24 0-40"/><path d="M90 85c-12-14 12-22 0-38s10-24 0-40"/></svg>
+      <div class="tapa" aria-hidden="true">
+        <svg viewBox="0 0 200 150">
+          <defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A302A"/><stop offset=".5" stop-color="#231D19"/><stop offset="1" stop-color="#14100D"/></linearGradient></defs>
+          <ellipse cx="100" cy="16" rx="16" ry="9" fill="currentColor"/>
+          <rect x="94" y="20" width="12" height="10" fill="currentColor"/>
+          <path d="M8 130C8 60 50 28 100 28s92 32 92 102Z" fill="url(#metal)" stroke="currentColor" stroke-width="3"/>
+          <path d="M40 100c4-30 22-50 48-58" fill="none" stroke="#F4A35C" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+          <rect x="0" y="128" width="200" height="12" rx="6" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+    <p class="titulo-menu guion">Menú</p>
+    <div class="datos">
+      <div><b>Calle Bolívar, al lado de la farmacia</b>Negocio de ejemplo</div>
+      <div class="der"><b id="estado">Lunes a sábado</b>11:00 am a 4:00 pm</div>
+    </div>
+    <a class="bajar" href="#menu-del-dia">Ver la carta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></a>
+  </section>
+
+  <nav class="secciones" id="secciones" aria-label="Secciones de la carta"></nav>
+  <main id="carta"></main>
+  <footer class="pie"><span class="guion">¡Buen provecho!</span>Precios de ejemplo. Tasa de ejemplo: Bs 100,00 por $1; en la carta real el restaurante la actualiza cada día.<br>Carta digital hecha por <a href="../../index.html">Kabetek</a>.</footer>
+</div>
+<button class="pedido-btn" id="pedido-btn" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 8V6"/></svg>Mi pedido <b id="pedido-num">0</b></button>
+<div class="velo" id="velo" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
