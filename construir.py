@@ -19,7 +19,7 @@ RAIZ = Path(__file__).parent
 # El número de WhatsApp NO está aquí a propósito: vive en js/kabi.js, partido, para que
 # no se pueda copiar fácilmente de la web. Para cambiarlo, edita PARTES_WA en ese archivo.
 INSTAGRAM = "https://www.instagram.com/kabetek/"
-TIKTOK = "https://www.tiktok.com/@kabetek"
+TIKTOK = "https://www.tiktok.com/@kabetek.ve"
 URL_BASE = "https://kabetek.com/"
 
 MENU = [("servicios", "Servicios", "servicios.html"), ("sectores", "Sectores", "sectores.html"),
