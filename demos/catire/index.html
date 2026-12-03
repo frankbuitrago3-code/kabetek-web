@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Catire Hot Dogs</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Propuesta de carta digital con pedidos por WhatsApp para todas las sucursales de El Catire Hot Dogs, preparada por Kabetek.">
+<meta name="theme-color" content="#E3262B">
+<link rel="icon" href="fotos/logo-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,700..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="aviso-demo">Propuesta de <a href="../../index.html">Kabetek</a> para El Catire Hot Dogs: carta y precios de ejemplo</p>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="fotos/logo.webp" alt="El Catire Hot Dogs" width="299" height="299"></a>
+  <button class="sucursal-btn" id="sucursal-btn" type="button" aria-haspopup="dialog">
+    <span class="sucursal-txt">Pides en</span>
+    <b id="sucursal-nombre">Elige tu Catire</b>
+  </button>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="portada-txt">
+    <p class="desde">El mejor perro caliente de la ciudad desde 2003</p>
+    <h1>El único que termina en una montaña de queso amarillo</h1>
+    <a class="boton rojo" href="#carta">Pedir ahora</a>
+  </div>
+  <figure class="foto-portada">
+    <img src="fotos/portada.webp" alt="Dos perros calientes cubiertos con una montaña de queso amarillo rallado" width="1376" height="768">
+  </figure>
+</section>
+
+<section class="carta" id="carta">
+  <div class="carta-cab">
+    <h2>La carta</h2>
+    <div class="moneda" id="moneda" role="group" aria-label="Moneda"></div>
+  </div>
+  <nav class="pestanas" id="pestanas" aria-label="Categorías"></nav>
+  <div id="lista"></div>
+</section>
+
+<section class="sucursales" id="sucursales">
+  <h2>Seis locales y un food truck</h2>
+  <div class="paises" id="paises"></div>
+</section>
+</main>
+
+<footer class="pie">
+  <img src="fotos/logo.webp" alt="" width="299" height="299" loading="lazy">
+  <p>El Catire Hot Dogs, desde 2003.</p>
+  <p class="redes"><a href="https://www.instagram.com/elcatirehotdogsvzla/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@elcatirehotdogs" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.facebook.com/Elcatirehotdogs" target="_blank" rel="noopener">Facebook</a></p>
+  <p class="nota">Demo: carta, precios y tasas de ejemplo (Bs 100 y COP 4.000 por $1). En esta demo todos los pedidos van al WhatsApp principal; en la versión final cada sucursal recibe los suyos. Hecho por <a href="../../index.html">Kabetek</a>.</p>
+</footer>
+
+<button class="pedido-btn" id="pedido-btn" type="button" hidden>
+  <span>Ver pedido</span><b id="pedido-num">0</b><em id="pedido-total"></em>
+</button>
+
+<dialog id="d-sucursal" class="hoja">
+  <form method="dialog" class="hoja-cuerpo">
+    <h2>¿En qué Catire estás?</h2>
+    <p class="hoja-sub">Así ves los precios en tu moneda y el pedido le llega a esa sucursal.</p>
+    <div id="lista-sucursales"></div>
+  </form>
+</dialog>
+
+<dialog id="d-plato" class="hoja">
+  <form method="dialog" class="hoja-cuerpo" id="f-plato"></form>
+</dialog>
+
+<dialog id="d-pedido" class="hoja">
+  <form method="dialog" class="hoja-cuerpo" id="f-pedido"></form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
