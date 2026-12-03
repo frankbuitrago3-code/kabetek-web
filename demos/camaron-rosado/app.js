@@ -219,6 +219,7 @@
   const reserva = $("#reserva");
   const manana = new Date(Date.now() + 864e5);
   reserva.fecha.min = `${manana.getFullYear()}-${String(manana.getMonth() + 1).padStart(2, "0")}-${String(manana.getDate()).padStart(2, "0")}`;
+  reserva.fecha.value = reserva.fecha.min;
   reserva.addEventListener("submit", (e) => {
     e.preventDefault();
     const r = reserva;
