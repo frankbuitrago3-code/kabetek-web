@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Honey'Tortas · Coloncito</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Propuesta de carta digital y encargo de tortas por WhatsApp para Honey'Tortas, preparada por Kabetek.">
+<meta name="theme-color" content="#3A2018">
+<link rel="icon" href="fotos/logo-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:ital,wght@0,400..900;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="aviso-demo">Propuesta de <a href="../../index.html">Kabetek</a> para Honey'Tortas, con precios de ejemplo. Muestra disponible hasta el lunes 7 de diciembre.</p>
+
+<div class="caducada" id="caducada" hidden>
+  <img src="fotos/logo.webp" alt="" width="249" height="249">
+  <h2>Esta muestra ya no está disponible</h2>
+  <p>Si quieres verla de nuevo o tenerla lista con tu menú real, escríbenos y la activamos.</p>
+  <a class="boton" id="caducada-wa" href="../../index.html">Escribir a Kabetek por WhatsApp</a>
+</div>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="fotos/logo.webp" alt="Honey'Tortas" width="249" height="249"><span>Honey'Tortas</span></a>
+  <nav class="barra-nav" aria-label="Secciones">
+    <a href="#encargo">Encargar torta</a>
+    <a href="#carta">Carta</a>
+  </nav>
+</header>
+<div class="ganache" aria-hidden="true"></div>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="portada-txt">
+    <p class="lugar">Coloncito, Táchira · desde 2022</p>
+    <h1>Tu torta, tal como la imaginas</h1>
+    <p class="entrada">Tortas personalizadas para cumpleaños, quince años y cualquier ocasión. Y cada día, desayunos y meriendas en nuestro local.</p>
+    <div class="acciones">
+      <a class="boton" href="#encargo">Encargar mi torta</a>
+      <a class="boton boton-claro" href="#carta">Ver la carta</a>
+    </div>
+  </div>
+  <figure class="portada-foto">
+    <img src="fotos/barbie.webp" alt="Torta de pisos temática de Barbie en la playa, con piscina, tablas de surf y una muñeca" width="854" height="1000">
+    <figcaption>Barbie Malibú, para los 9 años de Aranza</figcaption>
+  </figure>
+</section>
+
+<section class="encargo" id="encargo">
+  <div class="encargo-cab">
+    <h2>Encarga tu torta</h2>
+    <p>Elige cómo la quieres y te llega el pedido completo por WhatsApp. Allí nos mandas la foto de referencia y confirmamos precio y entrega.</p>
+  </div>
+  <div class="encargo-rejilla">
+    <form class="formulario" id="f-torta" novalidate>
+      <fieldset class="paso">
+        <legend><span class="num">1</span> ¿Qué torta?</legend>
+        <div class="chips" data-campo="tipo"></div>
+      </fieldset>
+      <fieldset class="paso">
+        <legend><span class="num">2</span> Tamaño</legend>
+        <div class="chips" data-campo="tamano"></div>
+      </fieldset>
+      <fieldset class="paso">
+        <legend><span class="num">3</span> Sabor</legend>
+        <div class="dos">
+          <label>Bizcocho<select name="bizcocho" id="bizcocho"></select></label>
+          <label>Relleno<select name="relleno" id="relleno"></select></label>
+        </div>
+      </fieldset>
+      <fieldset class="paso">
+        <legend><span class="num">4</span> Decoración</legend>
+        <label>Temática o idea<input name="tematica" id="tematica" maxlength="80" placeholder="Ej.: Spiderman, flores naturales, Cenicienta…"></label>
+        <div class="dos">
+          <label>Nombre en la torta<input name="nombre" id="nombre-torta" maxlength="30" placeholder="Ej.: Kendriel"></label>
+          <label>Edad<input name="edad" id="edad" inputmode="numeric" maxlength="3" placeholder="Ej.: 3"></label>
+        </div>
+      </fieldset>
+      <fieldset class="paso">
+        <legend><span class="num">5</span> Entrega</legend>
+        <div class="dos">
+          <label>Fecha<input type="date" name="fecha" id="fecha" required></label>
+          <label>¿Cómo?<select name="entrega" id="entrega">
+            <option value="retiro">Retiro en el local</option>
+            <option value="domicilio">A domicilio en Coloncito</option>
+          </select></label>
+        </div>
+        <label id="caja-direccion" hidden>Dirección<input name="direccion" id="direccion" maxlength="120" placeholder="Calle, casa, punto de referencia"></label>
+        <label>Tu nombre<input name="cliente" id="cliente" maxlength="40" required placeholder="Para saber quién encarga"></label>
+        <p class="nota-fecha">Las personalizadas se encargan con al menos 3 días de anticipación.</p>
+      </fieldset>
+      <div class="resumen-torta">
+        <p><span>Precio aproximado</span><b id="precio-torta">—</b></p>
+        <button class="boton" type="submit">Enviar encargo por WhatsApp</button>
+        <p class="error" id="error-torta" role="alert"></p>
+      </div>
+    </form>
+
+    <aside class="galeria" aria-labelledby="titulo-galeria">
+      <h3 id="titulo-galeria">Algunas que hemos hecho</h3>
+      <ul class="galeria-lista">
+        <li><img src="fotos/spiderman.webp" alt="Torta azul de Spiderman con telaraña y el número 3" width="669" height="800" loading="lazy"><span>Spiderman, 3 años</span></li>
+        <li><img src="fotos/quince.webp" alt="Torta de cuatro pisos turquesa con carroza dorada, rosas y reloj" width="475" height="800" loading="lazy"><span>Quince años de cuento</span></li>
+        <li><img src="fotos/flores.webp" alt="Torta de chocolate cubierta de flores naturales y crema de colores" width="800" height="727" loading="lazy"><span>Flores naturales</span></li>
+        <li><img src="fotos/rosas.webp" alt="Torta blanca con rosas rojas y letras doradas de cumpleaños" width="612" height="800" loading="lazy"><span>Rosas y dorado</span></li>
+        <li><img src="fotos/frutas.webp" alt="Dos tortas frías cubiertas de fresas, kiwi, durazno y uvas, con maní" width="623" height="800" loading="lazy"><span>Torta fría de frutas</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="carta" id="carta">
+  <div class="carta-cab">
+    <h2>La carta</h2>
+    <p id="mesa-aviso" class="mesa-aviso" hidden></p>
+  </div>
+  <nav class="pestanas" id="pestanas" aria-label="Categorías"></nav>
+  <div id="lista" class="lista"></div>
+</section>
+
+<section class="visitanos">
+  <div>
+    <h2>Visítanos</h2>
+    <p>Carrera 5, entre calles 7 y 8<br>Coloncito, Táchira</p>
+    <p class="acciones">
+      <a class="boton boton-claro" href="https://www.google.com/maps/search/?api=1&query=Honey%20Tortas%20Coloncito%20T%C3%A1chira" target="_blank" rel="noopener">Cómo llegar</a>
+      <a class="boton boton-claro" id="wa-directo" href="#">Escribir por WhatsApp</a>
+    </p>
+  </div>
+  <img src="fotos/combo-tortas.webp" alt="Tres tortas decoradas con caramelos de colores, galleta y maní, junto a gelatina y refresco" width="800" height="769" loading="lazy">
+</section>
+</main>
+
+<footer class="pie">
+  <img src="fotos/logo.webp" alt="" width="249" height="249" loading="lazy">
+  <p>Honey'Tortas · Tortas y algo más</p>
+  <p><a href="https://www.instagram.com/honeytortas_/" target="_blank" rel="noopener">Instagram @honeytortas_</a></p>
+  <p class="nota">Demo: carta y precios de ejemplo en pesos colombianos (el combo de torta es el publicado). Las fotos son de su Instagram. Hecho por <a href="../../index.html">Kabetek</a>.</p>
+</footer>
+
+<button class="pedido-btn" id="pedido-btn" type="button" hidden>
+  <span>Ver pedido</span><b id="pedido-num">0</b><em id="pedido-total"></em>
+</button>
+
+<dialog id="d-plato" class="hoja">
+  <form method="dialog" class="hoja-cuerpo" id="f-plato"></form>
+</dialog>
+<dialog id="d-pedido" class="hoja">
+  <form method="dialog" class="hoja-cuerpo" id="f-pedido"></form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
