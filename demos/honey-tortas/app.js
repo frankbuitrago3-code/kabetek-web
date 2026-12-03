@@ -54,6 +54,7 @@ const CATEGORIAS = [
 const ITEMS = Object.fromEntries(CATEGORIAS.flatMap(c => c.items.map(i => [i.id, i])));
 
 const $ = s => document.querySelector(s);
+const FOTOS = document.body.dataset.fotos || "fotos/"; // la versión B vive en b/ y usa ../fotos/
 const pesos = n => "$" + Math.round(n).toLocaleString("es-CO") ;
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const enlaceWa = (texto, numero = WHATSAPP) => `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
@@ -153,7 +154,7 @@ function pintarCarta() {
   const cat = CATEGORIAS.find(c => c.id === categoria);
   $("#lista").innerHTML = cat.items.map(i => `
     <article class="plato${i.estrella ? " estrella" : ""}">
-      <img src="fotos/${i.foto}" alt="${esc(i.nombre)}" loading="lazy">
+      <img src="${FOTOS}${i.foto}" alt="${esc(i.nombre)}" loading="lazy">
       <div class="plato-txt">
         <h3>${esc(i.nombre)}</h3>
         <p>${esc(i.desc)}</p>
@@ -171,7 +172,7 @@ function abrirPlato(id) {
   let cantidad = 1;
   const f = $("#f-plato");
   f.innerHTML = `
-    <img class="hoja-foto" src="fotos/${i.foto}" alt="">
+    <img class="hoja-foto" src="${FOTOS}${i.foto}" alt="">
     <h2>${esc(i.nombre)}</h2>
     <p class="hoja-sub">${esc(i.desc)}</p>
     ${i.opciones ? `<fieldset class="opciones"><legend>Elige</legend>${i.opciones.map((o, n) =>
