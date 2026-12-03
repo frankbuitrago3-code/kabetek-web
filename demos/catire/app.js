@@ -193,9 +193,19 @@ function enviar() {
   f.querySelector(".burbuja").textContent = msg;
 }
 
-// ---- Inicio ----
-const porQR = new URLSearchParams(location.search).get("sucursal");
-const guardada = localStorage.getItem("ct-sucursal");
-pintarSucursales();
-elegirSucursal(porQR || guardada);
-if (!sucursal) setTimeout(() => $("#d-sucursal").showModal(), 900);
+// ---- Muestra con fecha límite: domingo 6 de diciembre, 23:59 hora de Venezuela ----
+const CADUCA = new Date("2026-12-07T03:59:00Z");
+if (Date.now() > CADUCA.getTime()) {
+  const kabetek = ["34", "691", "236", "561"].join("");
+  $("#caducada-wa").href = "https://wa.me/" + kabetek + "?text=" + encodeURIComponent("Hola Kabetek, vi la muestra de la carta de El Catire Hot Dogs y quiero hablar de ella.");
+  $("#caducada").hidden = false; document.body.classList.add("cerrada");
+}
+
+// ---- Inicio (solo si la muestra sigue activa) ----
+if (!document.body.classList.contains("cerrada")) {
+  const porQR = new URLSearchParams(location.search).get("sucursal");
+  const guardada = localStorage.getItem("ct-sucursal");
+  pintarSucursales();
+  elegirSucursal(porQR || guardada);
+  if (!sucursal) setTimeout(() => $("#d-sucursal").showModal(), 900);
+}

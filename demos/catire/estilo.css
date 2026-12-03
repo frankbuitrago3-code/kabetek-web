@@ -139,3 +139,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .modos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .burbuja { background: #DCF8C6; border-radius: 14px 14px 4px 14px; padding: 12px 14px; white-space: pre-wrap; font-size: 14px; line-height: 1.45; color: #1d2b1d; max-height: 40vh; overflow: auto; }
 .boton.wa { white-space: nowrap; background: #1FAF54; color: #fff; box-shadow: 0 4px 0 #157a3a; }
+
+/* Muestra caducada */
+.caducada { position: fixed; inset: 0; z-index: 100; background: var(--amarillo); display: grid; place-content: center; justify-items: center; gap: 16px; padding: 24px; text-align: center; }
+.caducada img { width: 120px; }
+.caducada h2 { font-stretch: 62%; font-weight: 900; font-size: clamp(38px, 9vw, 64px); line-height: .95; color: var(--rojo); max-width: 14ch; }
+.caducada p { max-width: 40ch; }
+body.cerrada { overflow: hidden; }
